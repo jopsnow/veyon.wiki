@@ -1,4 +1,4 @@
-**## Cross compiling Veyon for Windows on Linux**
+## Cross compiling Veyon for Windows on Linux**
 * Create an Ubuntu 18.04 installation, e.g. by using the netboot installer at http://archive.ubuntu.com/ubuntu/dists/artful/main/installer-amd64/current/images/netboot/mini.iso
 
 * Install the add-apt-repository tool and the mingw repository
